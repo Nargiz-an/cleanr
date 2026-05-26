@@ -1,0 +1,10 @@
+Package: cleanr
+Title: Clean and Rename Data Frames
+Description: This package provides easy cleaning tools for Data Frame. It converts column types, removes rows with NA and standardize column names.
+Version: 1.0
+Authors@R: person("Nargiz", "Huseynova", email = "huseynova.nargiz@gmail.com", role = c("aut", "cre", "cph"))
+License: MIT + file LICENSE
+Video: https://youtu.be/fJ8JhITSF1k
+
+
+
